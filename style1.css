@@ -1,0 +1,114 @@
+*{
+   margin:0 ; 
+   padding:0 ;
+   box-sizing: border-box;
+   font-family: 'Poppins',sans-serif;
+}
+body,html{
+    height:100% ;
+    width:100% ;
+}
+body{
+    background: url(./shutterstock_1154457493.jpg.webp) no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 5%;
+}
+
+.form-box{
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 370px;
+    width: 100%;
+    box-shadow: -8px -8px 20px rgba(255,255,255,0.3),
+    8px 8px 20px rgba(0,102,204,0.2),
+    inset -1px -1px 2px rgba(255,255,255,0.2),
+    inset 1px 1px 3px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.3);
+    
+}
+.form-box h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #004a80;
+}
+.form-box label{
+    font-size: 15px;
+    color: #799bb3;
+    margin-top: 15px;
+    display: block;
+
+}
+.form-box input{
+    width: 100%;
+    padding: 14px 16px;
+    margin-top: 5px ;
+    border: none;
+    border-radius: 12px;
+    background: #e6f0fa;
+    box-shadow: inset 4px 4px 8px rgba(0,0,0,0.1),
+    inset -4px -4px 8px rgba(255,255,255,0.7);
+    transition: 0.3s ease;
+    color: #003355;
+    font-size: 15px;
+
+}
+p{
+    font-weight: bold;
+    line-height: 1.6;
+    margin: 0;
+    padding-top: 15px ;
+    color: #79a3c4;
+}
+.form-box input::placeholder{
+    color:#666;
+}
+
+.form-box input:focus{
+    outline:none;
+    box-shadow: inset 2px 2px 6px rgba(0,102,204,0.2),
+    inset -2px -2px 6px rgba(255,255,255,0.5);
+}
+.form-box button{
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 12px;
+    background: #d9efff;
+    color: #004a80;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 6px 6px 12px rgba(0,0,0,0.1), 
+    -6px -6px 12px rgba(255,255,255,0.7);
+    transition: all 0.3 ease;
+}
+.form-box button:hover{
+    background: #c0e4ff;
+    color: #003366;
+    box-shadow: inset 2px 2px 6px rgba(0,0,0,0.1),
+    inset -2px -2px 6px rgba(255,255,255,0.4);
+}
+@media(max-width:768px){
+    body{
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+    .form-box{
+        width: 100%;
+        max-width: 90%;
+    }
+}
+
+
+
+
+
+
+
+
+
